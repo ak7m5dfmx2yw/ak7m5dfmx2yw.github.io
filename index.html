@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91另类国产_国产另类影像_小众创作片单</title>
+<meta name="description" content="91另类国产聚焦国产另类影像创作，收录实验短片、非主流叙事长片、独立纪录与先锋动画条目，含片单推荐、更新动态、分类筛选、深度解析与观影路径指南，适合小众影像爱好者。">
+<meta name="keywords" content="国产另类影像,实验短片,独立纪录,先锋动画,小众片单">
+<style>
+:root{
+  --ink:#12100f;
+  --ink-2:#2c2725;
+  --ink-3:#5a524e;
+  --ink-4:#8a807a;
+  --line:#e0d9d3;
+  --line-2:#ece6e1;
+  --bg:#f6f2ee;
+  --panel:#fffdfb;
+  --panel-2:#f1eae4;
+  --brand:#a3331f;
+  --brand-2:#c9502f;
+  --brand-soft:#f7e6df;
+  --accent:#2c5f5a;
+  --accent-soft:#e2eeee;
+  --gold:#a8813a;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 2px rgba(28,20,15,.05),0 8px 24px -16px rgba(28,20,15,.28);
+  --shadow-lg:0 2px 4px rgba(28,20,15,.06),0 22px 44px -26px rgba(28,20,15,.34);
+  --ann-h:38px;
+  --head-h:64px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.35;margin:0;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2.5px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* ---------- 吸顶公告条 & 页头 ---------- */
+.sticky-top{position:sticky;top:0;z-index:60}
+.annbar{
+  height:var(--ann-h);display:flex;align-items:center;gap:14px;
+  background:var(--ink);color:#f3ece6;font-size:13px;
+  padding:0 20px;overflow:hidden;
+}
+.annbar .tag{
+  flex:0 0 auto;background:var(--brand);color:#fff;font-size:11px;font-weight:700;
+  padding:2px 8px;border-radius:20px;letter-spacing:.08em;
+}
+.annbar .ann-track{display:flex;gap:26px;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.annbar .ann-track::-webkit-scrollbar{display:none}
+.annbar .ann-track span{opacity:.9}
+.annbar b{color:#f6c9b8;font-weight:600}
+
+.head{
+  height:var(--head-h);background:rgba(255,253,251,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;
+  padding:0 20px;max-width:100%;box-shadow:0 1px 0 rgba(28,20,15,.02);
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand .mark{width:34px;height:34px;flex:0 0 auto}
+.brand .bname{font-size:18px;font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.brand .bname em{font-style:normal;color:var(--brand)}
+.nav{display:flex;gap:4px;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  color:var(--ink-2);font-size:14px;padding:7px 11px;border-radius:8px;white-space:nowrap;
+  transition:background .15s,color .15s;
+}
+.nav a:hover{background:var(--panel-2);color:var(--brand)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-mini{display:flex;align-items:center;border:1px solid var(--line);border-radius:20px;background:var(--panel);overflow:hidden}
+.search-mini input{
+  border:0;background:transparent;padding:6px 12px;font-size:13px;width:132px;font-family:inherit;color:var(--ink);
+}
+.search-mini input:focus{outline:none}
+.search-mini button{
+  border:0;background:var(--brand);color:#fff;font-size:12px;padding:6px 12px;cursor:pointer;font-family:inherit;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);font-size:13px;
+  padding:6px 13px;border-radius:20px;cursor:pointer;font-family:inherit;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- 通用容器 ---------- */
+.wrap{max-width:1300px;margin:0 auto;padding:0 20px}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%, #f3ddd2 0%, rgba(243,221,210,0) 68%),
+    radial-gradient(700px 320px at 4% 110%, #dfe9e7 0%, rgba(223,233,231,0) 70%),
+    linear-gradient(180deg,#fffdfb,#f8f3ef);
+  border-bottom:1px solid var(--line-2);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:46px;align-items:center;padding:52px 0 50px;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);border:1px solid #eed6cb;
+  padding:4px 12px;border-radius:20px;font-weight:700;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);letter-spacing:.02em;color:var(--ink);
+  margin-bottom:16px;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,#f0c9b8 62%);
+  padding:0 2px;
+}
+.hero-lead{font-size:16px;color:var(--ink-3);max-width:36em;margin-bottom:14px}
+.hero-lead strong{color:var(--ink);font-weight:600}
+.hero-sub{font-size:13.5px;color:var(--ink-4);margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;
+  padding:11px 22px;border-radius:26px;font-size:14.5px;font-weight:600;
+  box-shadow:0 10px 20px -12px rgba(163,51,31,.85);transition:transform .16s,background .16s;
+}
+.btn-primary:hover{background:#8d2a18;color:#fff;transform:translateY(-1px)}
+.btn-line{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);color:var(--ink-2);
+  padding:11px 20px;border-radius:26px;font-size:14.5px;background:var(--panel);transition:border-color .16s,color .16s;
+}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stats div{font-size:12.5px;color:var(--ink-4)}
+.hero-stats b{display:block;font-size:20px;color:var(--ink);font-weight:800;letter-spacing:.01em}
+
+.hero-visual{position:relative}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.frame{
+  position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  background:var(--panel);box-shadow:var(--shadow);
+}
+.frame img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.frame span{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 11px 9px;font-size:11.5px;color:#fff;
+  background:linear-gradient(180deg,rgba(0,0,0,0),rgba(12,8,6,.78));letter-spacing:.02em;
+}
+.frame.tall img{aspect-ratio:4/5}
+.frame.wide{grid-column:span 2}
+.frame.wide img{aspect-ratio:16/8}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-14px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:10px 14px;box-shadow:var(--shadow-lg);font-size:12px;color:var(--ink-3);
+  display:flex;align-items:center;gap:10px;
+}
+.hero-badge b{color:var(--brand);font-size:16px}
+
+/* ---------- 三栏门户 ---------- */
+.layout{
+  display:grid;grid-template-columns:178px minmax(0,1fr) 250px;gap:32px;
+  padding:34px 0 10px;align-items:start;
+}
+.channels{
+  position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 12px;box-shadow:var(--shadow);
+}
+.channels h2{
+  font-size:12px;letter-spacing:.16em;color:var(--ink-4);font-weight:700;
+  padding:0 8px 10px;border-bottom:1px solid var(--line-2);margin-bottom:8px;
+}
+.channels a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 8px;border-radius:7px;font-size:13.5px;color:var(--ink-2);
+}
+.channels a:hover{background:var(--panel-2);color:var(--brand)}
+.channels a i{font-style:normal;font-size:11px;color:var(--ink-4)}
+
+.side{
+  display:flex;flex-direction:column;gap:20px;
+  position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);
+}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);
+}
+.side-card h3{
+  font-size:13px;letter-spacing:.1em;color:var(--ink);margin-bottom:12px;
+  padding-bottom:9px;border-bottom:1px solid var(--line-2);
+}
+.rank-list li{display:flex;gap:9px;padding:7px 0;font-size:13px;border-bottom:1px dashed var(--line-2)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  flex:0 0 18px;height:18px;border-radius:5px;background:var(--panel-2);color:var(--ink-3);
+  font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px;
+}
+.rank-list li:nth-child(1) .no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .no{background:var(--brand-2);color:#fff}
+.rank-list li:nth-child(3) .no{background:var(--gold);color:#fff}
+.rank-list .t{color:var(--ink-2);line-height:1.5}
+.rank-list .t small{display:block;color:var(--ink-4);font-size:11.5px}
+.update-feed li{padding:8px 0;border-bottom:1px dashed var(--line-2);font-size:12.8px;color:var(--ink-3)}
+.update-feed li:last-child{border-bottom:0}
+.update-feed b{display:block;color:var(--ink);font-size:13px;font-weight:600}
+.update-feed time{color:var(--ink-4);font-size:11.5px}
+
+/* ---------- 主内容 ---------- */
+.main{display:flex;flex-direction:column;gap:34px;min-width:0}
+section.block{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+.block-head{margin-bottom:16px}
+.block-head .eyebrow{
+  font-size:11.5px;letter-spacing:.18em;color:var(--brand);font-weight:700;
+  display:block;margin-bottom:5px;
+}
+.block-head h2{font-size:21px;letter-spacing:.01em}
+.block-head p{font-size:13.5px;color:var(--ink-4);margin-top:6px}
+
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow);
+}
+.overview p{font-size:14.6px;color:var(--ink-2);margin-bottom:13px}
+.overview p:last-child{margin-bottom:0}
+.overview .k{color:var(--brand);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#d7c9c0}
+.card .cover{position:relative;background:var(--panel-2)}
+.card .cover img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.card .cover .kind{
+  position:absolute;top:9px;left:9px;background:rgba(18,16,15,.82);color:#fff;
+  font-size:11px;padding:2.5px 8px;border-radius:20px;letter-spacing:.05em;
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15.2px;line-height:1.45}
+.card p{font-size:12.9px;color:var(--ink-3);line-height:1.65}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;color:var(--accent);background:var(--accent-soft);
+  padding:1.5px 7px;border-radius:5px;
+}
+.meta{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:11.5px;color:var(--ink-4);margin-top:auto;padding-top:8px;border-top:1px dashed var(--line-2);
+}
+.meta .score{color:var(--brand);font-weight:700;font-size:13px}
+
+/* 动态列表 */
+.feed-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feed-row{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 18px;border-bottom:1px solid var(--line-2);
+}
+.feed-row:last-child{border-bottom:0}
+.feed-row:hover{background:#fdf8f4}
+.feed-row .date{
+  font-size:11.5px;color:var(--brand);background:var(--brand-soft);border-radius:6px;
+  text-align:center;padding:4px 0;font-weight:600;line-height:1.3;
+}
+.feed-row .date small{display:block;color:var(--ink-4);font-weight:400;font-size:10.5px}
+.feed-row .txt b{font-size:14px;font-weight:600;color:var(--ink);display:block;margin-bottom:1px}
+.feed-row .txt span{font-size:12.6px;color:var(--ink-3)}
+.feed-row .st{font-size:11px;color:var(--ink-4);white-space:nowrap}
+
+/* 分类 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px;display:flex;flex-direction:column;gap:5px;transition:border-color .16s,background .16s;
+}
+.cat:hover{border-color:var(--brand);background:#fff9f6}
+.cat b{font-size:14.5px;color:var(--ink)}
+.cat span{font-size:12px;color:var(--ink-4);line-height:1.55}
+.cat i{font-style:normal;font-size:11px;color:var(--brand);letter-spacing:.06em}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);
+}
+.deep h3{
+  font-size:17px;margin:24px 0 10px;padding-left:12px;border-left:3px solid var(--brand);
+}
+.deep h3:first-of-type{margin-top:8px}
+.deep p{font-size:14.5px;color:var(--ink-2);margin-bottom:12px}
+.deep ul{margin:0 0 14px;padding-left:2px}
+.deep ul li{
+  position:relative;padding-left:18px;font-size:14.2px;color:var(--ink-2);margin-bottom:7px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;
+  background:var(--brand-soft);border:1.5px solid var(--brand);
+}
+.deep .note{
+  background:var(--panel-2);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:12px 16px;font-size:13.5px;color:var(--ink-3);margin:16px 0;
+}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.compare div{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px;background:#fffdfb;
+}
+.compare h4{font-size:13.5px;margin-bottom:6px;color:var(--brand)}
+.compare p{font-size:13px;margin:0;color:var(--ink-3)}
+
+/* 路径步骤 */
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{
+  counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 18px;box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  font-size:17px;font-weight:800;color:var(--brand);letter-spacing:.02em;
+  border-right:1px solid var(--line-2);display:flex;align-items:center;
+}
+.step b{font-size:14.5px;display:block;margin-bottom:2px}
+.step p{font-size:13.2px;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 16px;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;padding:13px 0;font-size:14.5px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:18px;color:var(--brand);font-weight:400;line-height:1;flex:0 0 auto;
+  transition:transform .18s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{font-size:13.6px;color:var(--ink-3);padding:0 0 15px;border-top:1px dashed var(--line-2);padding-top:11px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;box-shadow:var(--shadow);
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+}
+.cmt .who b{font-size:13px;font-weight:600}
+.cmt .who time{font-size:11px;color:var(--ink-4);margin-left:auto}
+.cmt p{font-size:13.2px;color:var(--ink-2);line-height:1.7}
+.cmt p em{font-style:normal;color:var(--brand);font-weight:600}
+
+/* 资讯 */
+.news{display:grid;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:15px 18px;
+  border-bottom:1px solid var(--line-2);align-items:center;
+}
+.news-item:last-child{border-bottom:0}
+.news-item img{width:120px;height:80px;object-fit:cover;border-radius:8px;background:var(--panel-2)}
+.news-item h4{font-size:14.6px;margin-bottom:3px}
+.news-item p{font-size:12.8px;color:var(--ink-3);line-height:1.6}
+.news-item time{font-size:11.5px;color:var(--ink-4);display:block;margin-top:4px}
+
+/* 相关推荐标签 */
+.rel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rel{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:11px 14px;font-size:13.4px;color:var(--ink-2);transition:border-color .16s,color .16s;
+}
+.rel:hover{border-color:var(--brand);color:var(--brand)}
+.rel small{color:var(--ink-4);font-size:11.5px;white-space:nowrap}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px;margin-top:4px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 16px 4px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand);
+}
+.tl-item b{font-size:13.8px;display:block}
+.tl-item span{font-size:12.5px;color:var(--ink-4)}
+.tl-item p{font-size:13px;color:var(--ink-3);margin-top:2px}
+
+.search-empty{
+  display:none;background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius-sm);
+  padding:26px;text-align:center;color:var(--ink-4);font-size:13.5px;
+}
+.search-empty.on{display:block}
+.hide{display:none !important}
+
+/* ---------- 页尾 ---------- */
+footer{
+  margin-top:48px;background:var(--ink);color:#d8cec7;padding:44px 0 26px;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand .bname{color:#fff;font-size:17px;font-weight:800}
+.foot-brand .bname em{font-style:normal;color:#e8896b}
+footer h4{font-size:12.5px;letter-spacing:.14em;color:#fff;margin-bottom:12px;font-weight:700}
+footer p{font-size:13px;line-height:1.8;color:#ada29b}
+footer li{font-size:13px;padding:3px 0}
+footer li a{color:#c9beb7}
+footer li a:hover{color:#f0a68d}
+.foot-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:18px;font-size:12px;color:#8d827c}
+.foot-bottom span{max-width:60em}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1120px){
+  .layout{grid-template-columns:168px minmax(0,1fr);gap:26px}
+  .side{position:static;grid-column:1 / -1;flex-direction:row;flex-wrap:wrap;gap:16px}
+  .side-card{flex:1 1 300px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;padding:40px 0}
+  .hero-visual{max-width:520px}
+  .layout{grid-template-columns:1fr;gap:26px}
+  .channels{position:static;display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:12px}
+  .channels h2{width:100%;border:0;padding:0 4px 6px;margin:0}
+  .channels a{padding:6px 11px;border:1px solid var(--line);background:#fffdfb}
+  .channels a i{display:none}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px;--head-h:58px}
+  .annbar{font-size:12px;gap:10px;padding:0 14px}
+  .head{gap:12px;padding:0 14px}
+  .brand .bname{font-size:16px}
+  .nav{display:none}
+  .search-mini input{width:96px}
+  .wrap{padding:0 14px}
+  .hero h1{font-size:28px}
+  .hero-stats{gap:18px}
+  .card-grid{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .rel-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .feed-row{grid-template-columns:52px minmax(0,1fr);gap:10px}
+  .feed-row .st{display:none}
+  .news-item{grid-template-columns:88px minmax(0,1fr);gap:12px}
+  .news-item img{width:88px;height:64px}
+  .deep{padding:20px 18px}
+  .overview{padding:18px}
+  .side{flex-direction:column}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="annbar" role="region" aria-label="站内更新公告">
+    <span class="tag">更新</span>
+    <div class="ann-track">
+      <span>11 月 25 日新增 <b>9 部</b> 另类短片条目，实验单元《锈色回声》上线</span>
+      <span>本周专题：<b>非线叙事</b> 国产长片 12 部合辑已整理</span>
+      <span>《潮间带日记》第 6 章解封，附导演手记</span>
+    </div>
+  </div>
+  <header class="head">
+    <a class="brand" href="/#top" aria-label="91另类国产 首页">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#12100f"/>
+        <path d="M12 27.5V13.2l7.6 5.1v-5.1L27.2 20l-7.6 6.2v-5.1L12 27.5z" fill="#f2b79f"/>
+        <circle cx="31" cy="10" r="2.6" fill="#a3331f"/>
+      </svg>
+      <span class="bname">91<em>另类国产</em></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/#channels">频道</a>
+      <a href="/#pick">精选片单</a>
+      <a href="/#feed">更新动态</a>
+      <a href="/#cats">分类</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">观影路径</a>
+      <a href="/#faq">问答</a>
+      <a href="/#comments">影迷评论</a>
+      <a href="/#news">资讯</a>
+      <a href="/#timeline">时间线</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search-mini" role="search" onsubmit="return false">
+        <label for="q" style="position:absolute;left:-9999px">站内查找条目</label>
+        <input id="q" type="search" placeholder="查找条目 / 类型" autocomplete="off">
+        <button type="button" id="qbtn">查找</button>
+      </form>
+    </div>
+  </header>
+</div>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-kicker">国产另类影像 · 独立创作单元</span>
+        <h1>91另类国产</h1>
+        <p class="hero-lead">把镜头交给不走常规路的人：<strong>实验短片、非线叙事长片、独立纪录、先锋动画</strong>四个方向持续收录，按创作手法与观看门槛重新编排。</p>
+        <p class="hero-sub">已整理 486 部条目 · 31 个创作小组 · 每周四固定更新片单与导演手记</p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="/#pick">进入本周精选片单
+            <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn-line" href="/#deep">看创作手法解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>486</b>收录条目</div>
+          <div><b>4</b>创作方向</div>
+          <div><b>9</b>今日新增</div>
+          <div><b>31</b>合作创作小组</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frames">
+          <div class="frame tall">
+            <img src="https://picsum.photos/seed/91lingei-short01/400/600" width="400" height="600" alt="实验短片《锈色回声》剧照，铁锈色厂房与独行者" loading="lazy">
+            <span>锈色回声 · 实验短片</span>
+          </div>
+          <div class="frame">
+            <img src="https://picsum.photos/seed/91lingei-doc02/400/300" width="400" height="300" alt="独立纪录《潮间带日记》海边渔民清晨作业画面" loading="lazy">
+            <span>潮间带日记 · 纪录</span>
+          </div>
+          <div class="frame">
+            <img src="https://picsum.photos/seed/91lingei-anim03/400/300" width="400" height="300" alt="先锋动画《纸鹞不飞》手绘剪纸风格画面" loading="lazy">
+            <span>纸鹞不飞 · 先锋动画</span>
+          </div>
+          <div class="frame wide">
+            <img src="https://picsum.photos/seed/91lingei-film04/800/400" width="800" height="400" alt="非线叙事长片《三夜半》夜戏长镜头剧照" loading="lazy">
+            <span>三夜半 · 非线叙事长片</span>
+          </div>
+        </div>
+        <div class="hero-badge"><b>+9</b>今日新收录条目</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左侧频道 -->
+    <nav class="channels" id="channels" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <a href="/#pick">实验短片 <i>126</i></a>
+      <a href="/#pick">非线叙事长片 <i>84</i></a>
+      <a href="/#pick">独立纪录 <i>112</i></a>
+      <a href="/#pick">先锋动画 <i>73</i></a>
+      <a href="/#pick">散文电影 <i>39</i></a>
+      <a href="/#pick">伪纪录 <i>28</i></a>
+      <a href="/#pick">舞台影像 <i>17</i></a>
+      <a href="/#pick">装置短片 <i>7</i></a>
+      <a href="/#cats">按创作手法 <i>8 类</i></a>
+      <a href="/#guide">观影路径 <i>4 条</i></a>
+      <a href="/#timeline">解封时间线 <i>新</i></a>
+      <a href="/#news">社区资讯 <i>6 条</i></a>
+    </nav>
+
+    <!-- 中间主内容 -->
+    <main class="main">
+
+      <section class="block" id="overview">
+        <div class="block-head">
+          <span class="eyebrow">领域概览</span>
+          <h2>国产另类影像在做什么</h2>
+        </div>
+        <div class="overview">
+          <p>另类影像不是一个类型，而是一组共同选择的创作姿态：拒绝常规三幕结构、拒绝把情绪交给配乐、拒绝让人物只做情节的搬运工。在国内，这条线索大致分成四支。<span class="k">实验短片</span>最常见，多在 5 到 40 分钟之间，靠材质、剪辑节奏和声音设计完成表达，作者常常一人包办摄影与剪辑。<span class="k">非线叙事长片</span>把时间打散重排，观众需要在脑中自己拼出因果，典型做法是同一场戏在不同时间点重复出现、每次多给一点信息。</p>
+          <p><span class="k">独立纪录</span>强调长时间蹲守，一个题材跟拍三五年是常态，镜头不介入、不采访，靠剪辑建立观点。<span class="k">先锋动画</span>则把手绘、剪纸、沙画、定格与三维混合，画面本身就是叙事，很多作品没有对白，靠字幕卡与音效推进。近两年还多出两支交叉形态：散文电影用第一人称旁白串起家庭影像与城市空镜；伪纪录借档案、监控、访谈素材伪装成真实材料，考验观众的判断力。</p>
+          <p>当前值得关注的动向有三个。一是短片单元化，多个创作小组把作品按主题打包成 30 分钟左右的合辑放映；二是纪录与动画的边界模糊，出现用逐帧动画重建访谈声音的作品；三是解封机制，不少早年少见的条目在 2026 年下半年陆续放出完整版与导演手记，成为重新评估这批创作的机会。</p>
+        </div>
+      </section>
+
+      <section class="block" id="pick">
+        <div class="block-head">
+          <span class="eyebrow">本周精选</span>
+          <h2>值得投入时间的 9 部条目</h2>
+          <p>覆盖四个方向，按观看门槛从低到高排列，每条都标注了具体看点与时长。</p>
+        </div>
+        <div class="card-grid" id="cardGrid">
+
+          <article class="card" data-key="锈色回声 实验短片 声音设计 工业废墟">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-rust11/400/300" width="400" height="300" alt="实验短片《锈色回声》厂房铁锈墙面与逆光人影" loading="lazy">
+              <span class="kind">实验短片</span>
+            </div>
+            <div class="body">
+              <h3>锈色回声</h3>
+              <p>废弃厂房里的 27 分钟单人影像，全片只有环境声与三段手风琴。导演把摄影机固定在移动轨道上，让空间自己说话，适合第一次接触实验片的观众。</p>
+              <div class="tags"><span>声音设计</span><span>长镜头</span><span>工业废墟</span></div>
+              <div class="meta"><span>27 分钟 · 2026</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="三夜半 非线叙事 长片 时间重排 悬疑">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-3night12/400/300" width="400" height="300" alt="非线叙事长片《三夜半》深夜街道与路灯剧照" loading="lazy">
+              <span class="kind">非线叙事</span>
+            </div>
+            <div class="body">
+              <h3>三夜半</h3>
+              <p>同一夜的三段故事被打乱顺序，第三段其实是第一段的前因。看第二遍会注意到便利店时钟的三个不同读数，是全片最精巧的埋线。</p>
+              <div class="tags"><span>时间重排</span><span>城市夜戏</span><span>多视角</span></div>
+              <div class="meta"><span>108 分钟 · 2026</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="潮间带日记 独立纪录 渔民 长线跟拍">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-tide13/400/300" width="400" height="300" alt="独立纪录《潮间带日记》退潮滩涂与赶海人影" loading="lazy">
+              <span class="kind">独立纪录</span>
+            </div>
+            <div class="body">
+              <h3>潮间带日记</h3>
+              <p>跟拍东海一户赶海人家四年，从父子同船到儿子进城。全片没有一段采访，观点全部靠剪辑顺序建立，第 6 章新增导演手记。</p>
+              <div class="tags"><span>长线跟拍</span><span>家庭影像</span><span>无旁白</span></div>
+              <div class="meta"><span>96 分钟 · 2026</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="纸鹞不飞 先锋动画 剪纸 定格 无声">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-kite14/400/300" width="400" height="300" alt="先锋动画《纸鹞不飞》剪纸风格风筝与灰天空" loading="lazy">
+              <span class="kind">先锋动画</span>
+            </div>
+            <div class="body">
+              <h3>纸鹞不飞</h3>
+              <p>剪纸定格，18 分钟无对白。风筝飞不起来的过程被拆成 40 多个动作节点，画面只用灰、白、赭红三色，适合关注手工动画技法的观众。</p>
+              <div class="tags"><span>剪纸定格</span><span>无对白</span><span>手工动画</span></div>
+              <div class="meta"><span>18 分钟 · 2026</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="桥下无风 散文电影 第一人称 城市空镜">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-bridge15/400/300" width="400" height="300" alt="散文电影《桥下无风》高架桥下空镜与晨雾" loading="lazy">
+              <span class="kind">散文电影</span>
+            </div>
+            <div class="body">
+              <h3>桥下无风</h3>
+              <p>第一人称旁白讲述搬家七次的城市记忆，画面全是高架桥、旧小区、菜市场的空镜。旁白与画面对不上是刻意的，声音在讲另一段时间。</p>
+              <div class="tags"><span>第一人称</span><span>城市空镜</span><span>口述史</span></div>
+              <div class="meta"><span>62 分钟 · 2026</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="第七份证词 伪纪录 档案 访谈 判断">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-proof16/400/300" width="400" height="300" alt="伪纪录《第七份证词》桌面档案与录音带" loading="lazy">
+              <span class="kind">伪纪录</span>
+            </div>
+            <div class="body">
+              <h3>第七份证词</h3>
+              <p>用六份互相矛盾的访谈录音重建一桩旧事，第七份直到最后 6 分钟才出现。全片考验观众的判断力：谁在说谎，素材本身有没有被剪过。</p>
+              <div class="tags"><span>档案拼贴</span><span>访谈素材</span><span>不可靠叙述</span></div>
+              <div class="meta"><span>74 分钟 · 2026</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="夜班剧场 舞台影像 单机位 排练">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-stage17/400/300" width="400" height="300" alt="舞台影像《夜班剧场》空剧场座椅与单束顶光" loading="lazy">
+              <span class="kind">舞台影像</span>
+            </div>
+            <div class="body">
+              <h3>夜班剧场</h3>
+              <p>单机位记录一场没有观众的排练，演员在重复同一段台词时逐渐改词。影像保留了排练场的走位失误，反而成为全片最有张力的部分。</p>
+              <div class="tags"><span>单机位</span><span>排练记录</span><span>剧场</span></div>
+              <div class="meta"><span>51 分钟 · 2026</span><span class="score">7.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="回声校准 装置短片 三屏 循环">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-loop18/400/300" width="400" height="300" alt="装置短片《回声校准》三块屏幕循环影像装置" loading="lazy">
+              <span class="kind">装置短片</span>
+            </div>
+            <div class="body">
+              <h3>回声校准</h3>
+              <p>为三块竖屏设计的循环影像，单屏看是碎片，三屏并置才拼出完整动作。线上版本提供同步播放模式，建议按一次 8 分钟完整循环观看。</p>
+              <div class="tags"><span>三屏并置</span><span>循环影像</span><span>同步播放</span></div>
+              <div class="meta"><span>8 分钟循环 · 2026</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="冬至前四天 实验短片 家庭 手持 冬季">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/91lingei-winter19/400/300" width="400" height="300" alt="实验短片《冬至前四天》冬季窗玻璃与室内暖光" loading="lazy">
+              <span class="kind">实验短片</span>
+            </div>
+            <div class="body">
+              <h3>冬至前四天</h3>
+              <p>手持摄影拍一户人家过年前的四个夜晚，没有事件，只有做饭、修灯、翻旧相册。看完会明白另类影像不一定晦涩，也可以是极慢的注视。</p>
+              <div class="tags"><span>手持摄影</span><span>家庭日常</span><span>冬季</span></div>
+              <div class="meta"><span>43 分钟 · 2026</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="search-empty" id="searchEmpty">没有找到匹配的条目。可以试试「实验」「纪录」「动画」或具体片名，例如「三夜半」。</div>
+      </section>
+
+      <section class="block" id="feed">
+        <div class="block-head">
+          <span class="eyebrow">更新动态</span>
+          <h2>11 月 25 日前后上线的条目</h2>
+          <p>按时间倒序，含新条目、章节解封与导演手记发布。</p>
+        </div>
+        <div class="feed-panel">
+          <div class="feed-row"><div class="date">11-25<small>今天</small></div><div class="txt"><b>《锈色回声》完整版上线</b><span>补入导演关于长镜头轨道的 4 分钟口述说明。</span></div><div class="st">新增</div></div>
+          <div class="feed-row"><div class="date">11-25<small>今天</small></div><div class="txt"><b>《潮间带日记》第 6 章解封</b><span>新增 12 分钟，含 2023 年未采用的父子同船段落。</span></div><div class="st">解封</div></div>
+          <div class="feed-row"><div class="date">11-24<small>昨天</small></div><div class="txt"><b>《三夜半》导演评论轨发布</b><span>逐场讲解三次时间重排的剪辑取舍。</span></div><div class="st">更新</div></div>
+          <div class="feed-row"><div class="date">11-23</div><div class="txt"><b>《纸鹞不飞》增加分镜对照</b><span>上线 40 个动作节点的分镜手稿与成片对照。</span></div><div class="st">资料</div></div>
+          <div class="feed-row"><div class="date">11-22</div><div class="txt"><b>散文电影单元新增 3 部</b><span>《桥下无风》《旧城慢速》《母亲的录音带》同步收录。</span></div><div class="st">新增</div></div>
+          <div class="feed-row"><div class="date">11-21</div><div class="txt"><b>《第七份证词》上线声音解析</b><span>拆解六份访谈录音的响度差异与剪辑痕迹。</span></div><div class="st">解析</div></div>
+          <div class="feed-row"><div class="date">11-20</div><div class="txt"><b>《夜班剧场》补入第二场排练</b><span>新增 18 分钟，演员改词过程完整保留。</span></div><div class="st">更新</div></div>
+          <div class="feed-row"><div class="date">11-18</div><div class="txt"><b>《回声校准》同步播放模式上线</b><span>支持三屏按 8 分钟循环对齐，可手动校准。</span></div><div class="st">功能</div></div>
+          <div class="feed-row"><div class="date">11-16</div><div class="txt"><b>《冬至前四天》字幕修正</b><span>修正两处方言听写，补入拍摄地说明。</span></div><div class="st">修订</div></div>
+          <div class="feed-row"><div class="date">11-14</div><div class="txt"><b>先锋动画单元新增 5 部</b><span>含沙画《沙线》与三维混合《低空飞行》.</span></div><div class="st">新增</div></div>
+          <div class="feed-row"><div class="date">11-11</div><div class="txt"><b>独立纪录长线跟拍专题上线</b><span>汇总 9 部跟拍三年以上的作品与拍摄周期表。</span></div><div class="st">专题</div></div>
+          <div class="feed-row"><div class="date">11-08</div><div class="txt"><b>《桥下无风》旁白文本公开</b><span>发布第一人称旁白全文，标注与画面的时间错位。</span></div><div class="st">资料</div></div>
+        </div>
+      </section>
+
+      <section class="block" id="cats">
+        <div class="block-head">
+          <span class="eyebrow">分类入口</span>
+          <h2>按创作方向找片</h2>
+          <p>八个方向对应不同的观看预期，点进去看该方向下全部条目。</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="/#pick"><i>126 部</i><b>实验短片</b><span>材质、声音、结构优先，时长多在 40 分钟内</span></a>
+          <a class="cat" href="/#pick"><i>84 部</i><b>非线叙事</b><span>时间被打散，需要自己拼因果</span></a>
+          <a class="cat" href="/#pick"><i>112 部</i><b>独立纪录</b><span>长时间蹲守，不介入不采访</span></a>
+          <a class="cat" href="/#pick"><i>73 部</i><b>先锋动画</b><span>剪纸、沙画、定格与三维混合</span></a>
+          <a class="cat" href="/#pick"><i>39 部</i><b>散文电影</b><span>第一人称旁白配城市与家庭空镜</span></a>
+          <a class="cat" href="/#pick"><i>28 部</i><b>伪纪录</b><span>用档案与访谈伪装真实材料</span></a>
+          <a class="cat" href="/#pick"><i>17 部</i><b>舞台影像</b><span>排练与演出的单机位记录</span></a>
+          <a class="cat" href="/#pick"><i>7 部</i><b>装置短片</b><span>为多屏、循环、空间设计的影像</span></a>
+        </div>
+      </section>
+
+      <section class="block" id="deep">
+        <div class="block-head">
+          <span class="eyebrow">深度解析</span>
+          <h2>另类影像四条线的判断维度</h2>
+        </div>
+        <div class="deep">
+          <p>把另类影像当成一个整体去看，很容易得出“看不懂”的结论。真正有效的方式是按方向拆开，每个方向有自己的评价标准。下面按实验短片、非线叙事、独立纪录、先锋动画四条线分别说明，并给出可以实际操作的对照片单。</p>
+
+          <h3>实验短片：先看它用什么材料说话</h3>
+          <p>实验短片的核心不是故事，而是它选择用什么媒介属性完成表达。常见的有四类材料：空间的质感（锈迹、水汽、玻璃反光）、声音的层次（环境声、机械声、人声残片）、剪辑的节奏（重复、跳切、长镜停留）、以及画面本身的物理处理（16 毫米颗粒、过曝、失焦）。判断一部实验短片是否成立，看这四类材料里有没有至少一类被推到极致。</p>
+          <ul>
+            <li>《锈色回声》走的是空间加声音，27 分钟里移动轨道只换了三次速度。</li>
+            <li>《冬至前四天》走的是时间质感，四个夜晚的亮度变化比情节更重要。</li>
+            <li>如果一部短片四类材料都只是浅尝，通常看完只剩“氛围不错”的印象，很难留下具体记忆点。</li>
+          </ul>
+          <div class="note">一个实用判断：看完后能不能用一句话说清“它是靠什么让你有感觉的”。说不清，多半是材料没有推到极致，而不是你理解力不够。</div>
+
+          <h3>非线叙事：记录被打乱的时间坐标</h3>
+          <p>非线叙事长片的门槛在于观众要自己维护一张时间表。有效的方法是边看边记三类坐标：场景的物理标志（哪个房间、哪条街）、人物的状态标志（发型、伤口、说话方式）、道具的时间标志（日历、时钟、季节）。《三夜半》用的是便利店时钟的三个读数，每次出现都对应一个不同的夜晚，这是全片最直接的锚点。</p>
+          <div class="compare">
+            <div>
+              <h4>重排是为了揭示</h4>
+              <p>打乱顺序后，观众先看到结果再看到原因，情绪被重新分配。这类作品通常第二遍比第一遍更好看。</p>
+            </div>
+            <div>
+              <h4>重排只是装饰</h4>
+              <p>顺序换回来故事照样成立，说明结构没有承担意义。这类作品往往靠氛围和表演撑住，结构本身可替换。</p>
+            </div>
+          </div>
+
+          <h3>独立纪录：跟拍时长本身就是论点</h3>
+          <p>独立纪录最容易被低估的是时间成本。跟拍四年和跟拍四个月，得到的素材密度完全不同。《潮间带日记》从父子同船拍到儿子进城，中间跨了四个捕捞季，人物关系的松动是在第二年才出现的，这个变化无法靠一次采访获得。看这类作品时，可以注意三个信号：镜头是否始终保持在旁观距离、有没有出现摄制组被拍摄对象主动提及的时刻、剪辑是否保留了无事件的日常段落。</p>
+          <ul>
+            <li>保留无事件段落，通常意味着作者信任时间的说服力。</li>
+            <li>出现被拍摄对象直视镜头说话，说明关系已经发生变化，值得留意这一段前后的语气差异。</li>
+            <li>如果全片只有冲突和转折，没有日常，那更接近专题片而不是长线纪录。</li>
+          </ul>
+
+          <h3>先锋动画：技法决定叙事边界</h3>
+          <p>先锋动画的评价维度更接近工艺。剪纸定格受限于关节数量，所以动作往往分段明显；沙画依赖手部连续动作，所以转场更流畅但细节更少；三维混合可以做到无限细节，但如果只是模仿实拍，反而丢掉了动画的必要性。《纸鹞不飞》用三种颜色和 40 多个动作节点完成一件事，价值在于限制之下的精确，而不是画面复杂度。</p>
+          <p>把这四条线的判断维度对照着看，会发现它们共同指向一件事：另类影像不隐藏自己的制作方式，反而把制作方式变成内容的一部分。观众看懂“它是怎么做的”，往往比看懂“它讲了什么”更接近这类作品的核心。</p>
+        </div>
+      </section>
+
+      <section class="block" id="guide">
+        <div class="block-head">
+          <span class="eyebrow">体验指南</span>
+          <h2>第一次接触的观看顺序</h2>
+          <p>按门槛递增，四步走完基本能建立自己的判断标准。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div>
+              <b>第一步：从 40 分钟以内的实验短片入手</b>
+              <p>先看《冬至前四天》或《锈色回声》。这两部都不依赖复杂结构，注意力可以放在画面质感和声音上，适合建立对“材料说话”的直觉。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <b>第二步：看一部长线独立纪录</b>
+              <p>《潮间带日记》96 分钟，建议一次看完，不要分段。长线纪录的情绪是靠时间累积的，中断会削弱效果。看完再回看第 6 章新增段落，能明显感到时间跨度的作用。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <b>第三步：挑战一次非线叙事</b>
+              <p>《三夜半》第一遍不要暂停、不要回看，允许自己漏掉信息。第二遍再带纸笔记时间坐标，会发现自己第一遍漏掉的正是最有意思的部分。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <b>第四步：按兴趣分叉</b>
+              <p>喜欢手工艺感就去看先锋动画单元，喜欢判断与推理就去看伪纪录《第七份证词》，喜欢声音与空间就去看装置短片《回声校准》。三条分叉对应三种完全不同的观看习惯。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="faq">
+        <div class="block-head">
+          <span class="eyebrow">常见问题</span>
+          <h2>影迷问得最多的六个问题</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>实验短片一般多久更新一次？</summary>
+            <p>站内实验短片单元固定每周四整理一批，单次 3 到 9 部不等，视当周收到的授权与素材完整度而定。11 月 25 日这次新增 9 部，是近一个月最多的一次。遇到导演手记同步上线的情况，条目页会额外标注更新日期。</p>
+          </details>
+          <details>
+            <summary>非线叙事和普通倒叙有什么区别？</summary>
+            <p>倒叙是把结果放前面、原因放后面，顺序仍然是线性的。非线叙事会把时间顺序彻底打散，且打散本身承担表达功能。判断标准很简单：把顺序恢复成正常时间线后，如果作品的力量明显减弱，那它属于非线叙事；如果几乎没变化，那只是倒叙或插叙。</p>
+          </details>
+          <details>
+            <summary>第一次接触，从哪一部开始比较好？</summary>
+            <p>建议从《冬至前四天》开始，43 分钟，没有结构门槛，画面温和。看完如果觉得节奏太慢，可以直接跳到《三夜半》，用情节驱动进入；如果觉得还想更纯粹，就去《锈色回声》和《纸鹞不飞》。不建议第一部就看《第七份证词》，它的不可靠叙述需要一点观看经验。</p>
+          </details>
+          <details>
+            <summary>独立纪录和专题片怎么区分？</summary>
+            <p>主要看三点：有没有大量采访与解说词、是否保留无事件的日常段落、跟拍周期长短。独立纪录通常不用解说词，保留日常，跟拍周期以年计；专题片往往靠采访和旁白推进，节奏紧凑，拍摄周期短。两者不冲突，但观看预期不同。</p>
+          </details>
+          <details>
+            <summary>先锋动画为什么经常没有对白？</summary>
+            <p>因为对白会把画面变成情节的附庸。剪纸、沙画、定格这些技法本身的信息量已经很大，加入对白反而分散注意力。无对白作品通常用字幕卡、音效节奏和画面构图推进，观众需要更主动地读取画面细节。</p>
+          </details>
+          <details>
+            <summary>这类作品的评判标准通常是什么？</summary>
+            <p>不像商业片那样看完成度和观众覆盖，另类影像更看三件事：创作手法是否被推到极致、手法与表达是否互相支撑、作品是否留下了可辨识的个人痕迹。一部片子哪怕粗糙，只要在这三点上有两点的成立，通常就会被认为值得讨论。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="block" id="comments">
+        <div class="block-head">
+          <span class="eyebrow">影迷评论</span>
+          <h2>最近 30 天，大家在讨论什么</h2>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av">岑</span><b>岑野</b><time>11-25 10:12</time></div><p>《锈色回声》那段手风琴进来的时候我起了一身鸡皮疙瘩，前面 20 分钟几乎没声音，全靠厂房回声撑着。</p></div>
+          <div class="cmt"><div class="who"><span class="av">陆</span><b>陆行舟</b><time>11-25 09:40</time></div><p>《三夜半》第二遍才看懂便利店时钟，第一遍完全当成普通夜景片看了，现在想再刷一遍。</p></div>
+          <div class="cmt"><div class="who"><span class="av">苏</span><b>苏叶</b><time>11-24 22:05</time></div><p>《潮间带日记》第 6 章补的那段父子同船特别好，正片里删掉有点可惜，可能是怕节奏拖慢。</p></div>
+          <div class="cmt"><div class="who"><span class="av">何</span><b>何一鸣</b><time>11-24 20:31</time></div><p>《纸鹞不飞》的剪纸关节做得真细，40 多个动作节点，比我预想的费工。</p></div>
+          <div class="cmt"><div class="who"><span class="av">柳</span><b>柳迟</b><time>11-24 15:47</time></div><p>《桥下无风》旁白和画面不同步这件事我一开始以为是失误，看到导演手记才明白是设计。有点绕，但成立。</p></div>
+          <div class="cmt"><div class="who"><span class="av">闻</span><b>闻笛</b><time>11-23 21:18</time></div><p>说实话《第七份证词》我看了两遍还是没完全理清六份录音的先后，求解。</p></div>
+          <div class="cmt"><div class="who"><span class="av">程</span><b>程小满</b><time>11-23 18:02</time></div><p>《第七份证词》的重点其实不是先后，是每份录音的响度差，剪辑痕迹都在那儿。</p></div>
+          <div class="cmt"><div class="who"><span class="av">白</span><b>白露生</b><time>11-22 23:40</time></div><p>《夜班剧场》演员改词那段太真实了，排练场就是这样一点点变形的。</p></div>
+          <div class="cmt"><div class="who"><span class="av">谷</span><b>谷雨</b><time>11-22 14:26</time></div><p>《回声校准》三屏同步模式挺好用，就是手动校准有点麻烦，建议记一下偏移量。</p></div>
+          <div class="cmt"><div class="who"><span class="av">沈</span><b>沈砚</b><time>11-21 19:55</time></div><p>《冬至前四天》看得我想给我妈打个电话。没有事件，但一点也不闷。</p></div>
+          <div class="cmt"><div class="who"><span class="av">岑</span><b>岑岭</b><time>11-21 11:33</time></div><p>不太喜欢《桥下无风》的旁白，声音太压着画面了，个人观感。</p></div>
+          <div class="cmt"><div class="who"><span class="av">周</span><b>周砚池</b><time>11-20 22:07</time></div><p>《三夜半》的导演评论轨听了两遍，讲第三次重排那段特别清楚。</p></div>
+          <div class="cmt"><div class="who"><span class="av">夏</span><b>夏拾</b><time>11-20 16:44</time></div><p>希望先锋动画单元再多收点沙画，《沙线》那种质感太难得了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">邢</span><b>邢修</b><time>11-19 20:12</time></div><p>《潮间带日记》父子关系的松动真的只有长线跟拍才拍得出来，四年不是白拍的。</p></div>
+          <div class="cmt"><div class="who"><span class="av">林</span><b>林晚照</b><time>11-18 23:29</time></div><p>《锈色回声》27 分钟刚好，再长可能就撑不住了，这个长度控制得很好。</p></div>
+          <div class="cmt"><div class="who"><span class="av">贺</span><b>贺兰山</b><time>11-18 10:05</time></div><p>伪纪录这类我一向不太能接受，但《第七份证词》最后六分钟真的让我坐直了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">晏</span><b>晏清</b><time>11-17 21:36</time></div><p>《纸鹞不飞》三种颜色用得很克制，赭红只在风筝骨架上出现，细节。</p></div>
+          <div class="cmt"><div class="who"><span class="av">顾</span><b>顾长风</b><time>11-16 17:50</time></div><p>建议把实验短片按材质再分一次，金属、水、玻璃、纸，找起来更方便。</p></div>
+        </div>
+      </section>
+
+      <section class="block" id="news">
+        <div class="block-head">
+          <span class="eyebrow">相关资讯</span>
+          <h2>近一个月的社区与创作动态</h2>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news21/600/400" width="600" height="400" alt="国产另类影像联展海报与放映厅内景" loading="lazy">
+            <div>
+              <h4>国产另类影像冬季联展公布首批 12 部片目</h4>
+              <p>联展按“材料”“时间”“旁观”“手作”四个单元编排，实验短片与先锋动画占比过半。</p>
+              <time>2026-11-24</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news22/600/400" width="600" height="400" alt="独立纪录长线跟拍创作小组讨论现场" loading="lazy">
+            <div>
+              <h4>独立纪录长线跟拍专题上线：9 部作品跟拍周期公布</h4>
+              <p>专题列出每部作品的拍摄起止年份与素材总时长，最长一部跨了 7 年。</p>
+              <time>2026-11-22</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news23/600/400" width="600" height="400" alt="先锋动画工作坊剪纸与定格拍摄台" loading="lazy">
+            <div>
+              <h4>先锋动画工作坊开放报名：剪纸与沙画两期</h4>
+              <p>两期各招 20 人，结课作品将进入站内动画单元展映，报名截至 12 月 6 日。</p>
+              <time>2026-11-20</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news24/600/400" width="600" height="400" alt="伪纪录作品声音解析界面与波形图" loading="lazy">
+            <div>
+              <h4>《第七份证词》声音解析引发真假讨论</h4>
+              <p>解析公布六份录音响度差异，社区围绕“素材是否被二次剪辑”展开讨论。</p>
+              <time>2026-11-18</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news25/600/400" width="600" height="400" alt="散文电影城市空镜拍摄现场与高架桥" loading="lazy">
+            <div>
+              <h4>散文电影单元新增 3 部，城市空镜成共同特征</h4>
+              <p>新收录作品均以高架桥、旧小区、菜市场为主要场景，第一人称旁白成为标配。</p>
+              <time>2026-11-15</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/91lingei-news26/600/400" width="600" height="400" alt="短片合辑放映现场与观众席" loading="lazy">
+            <div>
+              <h4>短片合辑放映模式走热，30 分钟单元受到欢迎</h4>
+              <p>多个创作小组把作品按主题打包成 30 分钟左右的合辑，降低了首次观看的门槛。</p>
+              <time>2026-11-11</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="rel">
+        <div class="block-head">
+          <span class="eyebrow">相关推荐</span>
+          <h2>顺着这些方向继续找</h2>
+          <p>和热门片单不同，这里给的是可以延伸的创作方向与作品线索。</p>
+        </div>
+        <div class="rel-grid">
+          <a class="rel" href="/#pick">16 毫米颗粒质感短片 <small>14 部</small></a>
+          <a class="rel" href="/#pick">无对白作品合集 <small>21 部</small></a>
+          <a class="rel" href="/#pick">城市空镜与口述史 <small>12 部</small></a>
+          <a class="rel" href="/#pick">家庭影像与私人记忆 <small>18 部</small></a>
+          <a class="rel" href="/#pick">多屏与循环影像 <small>7 部</small></a>
+          <a class="rel" href="/#pick">沙画与剪纸定格 <small>9 部</small></a>
+          <a class="rel" href="/#pick">不可靠叙述与档案拼贴 <small>11 部</small></a>
+          <a class="rel" href="/#pick">单机位舞台记录 <small>17 部</small></a>
+        </div>
+      </section>
+
+      <section class="block" id="timeline">
+        <div class="block-head">
+          <span class="eyebrow">解封时间线</span>
+          <h2>近期条目解封与版本变动</h2>
+          <p>只记录版本发生实质变化的条目，含新增段落、修正与资料补入。</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item"><b>11 月 25 日 · 《锈色回声》完整版</b><span>新增导演口述 4 分钟</span><p>补充了移动轨道三次变速的具体设计意图。</p></div>
+          <div class="tl-item"><b>11 月 25 日 · 《潮间带日记》第 6 章</b><span>新增 12 分钟</span><p>解封 2023 年未采用的父子同船段落，附导演手记。</p></div>
+          <div class="tl-item"><b>11 月 24 日 · 《三夜半》评论轨</b><span>新增音轨</span><p>逐场讲解三次时间重排的剪辑取舍。</p></div>
+          <div class="tl-item"><b>11 月 20 日 · 《夜班剧场》第二场排练</b><span>新增 18 分钟</span><p>完整保留演员改词过程，含一次走位失误。</p></div>
+          <div class="tl-item"><b>11 月 16 日 · 《冬至前四天》字幕修正</b><span>修订</span><p>修正两处方言听写，补入拍摄地说明。</p></div>
+          <div class="tl-item"><b>11 月 8 日 · 《桥下无风》旁白文本</b><span>资料补入</span><p>公开第一人称旁白全文，标注与画面的时间错位点。</p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右侧辅助栏 -->
+    <aside class="side" aria-label="辅助信息">
+      <div class="side-card">
+        <h3>本周热度榜</h3>
+        <ol class="rank-list">
+          <li><span class="no">1</span><span class="t">三夜半<small>非线叙事 · 8.9</small></span></li>
+          <li><span class="no">2</span><span class="t">潮间带日记<small>独立纪录 · 9.1</small></span></li>
+          <li><span class="no">3</span><span class="t">第七份证词<small>伪纪录 · 8.7</small></span></li>
+          <li><span class="no">4</span><span class="t">锈色回声<small>实验短片 · 8.6</small></span></li>
+          <li><span class="no">5</span><span class="t">纸鹞不飞<small>先锋动画 · 8.4</small></span></li>
+          <li><span class="no">6</span><span class="t">冬至前四天<small>实验短片 · 8.3</small></span></li>
+          <li><span class="no">7</span><span class="t">桥下无风<small>散文电影 · 8.2</small></span></li>
+        </ol>
+      </div>
+      <div class="side-card">
+        <h3>最新更新</h3>
+        <ul class="update-feed">
+          <li><b>锈色回声 · 完整版</b><time>今天 09:30</time></li>
+          <li><b>潮间带日记 · 第 6 章</b><time>今天 08:50</time></li>
+          <li><b>三夜半 · 导演评论轨</b><time>昨天 21:10</time></li>
+          <li><b>纸鹞不飞 · 分镜对照</b><time>11 月 23 日</time></li>
+          <li><b>散文电影单元 +3</b><time>11 月 22 日</time></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h3>观影小提示</h3>
+        <p style="font-size:12.8px;color:var(--ink-3);line-height:1.75">实验短片建议戴耳机看，声音层次是主要信息；非线叙事第一遍不要暂停，允许自己漏信息，第二遍再记时间坐标。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#241f1c"/>
+            <path d="M12 27.5V13.2l7.6 5.1v-5.1L27.2 20l-7.6 6.2v-5.1L12 27.5z" fill="#f2b79f"/>
+            <circle cx="31" cy="10" r="2.6" fill="#c9502f"/>
+          </svg>
+          <span class="bname">91<em>另类国产</em></span>
+        </div>
+        <p>聚焦国产另类影像创作，收录实验短片、非线叙事长片、独立纪录与先锋动画四类条目，提供片单、更新动态、创作手法解析与观影路径参考。</p>
+      </div>
+      <div>
+        <h4>创作方向</h4>
+        <ul>
+          <li><a href="/#pick">实验短片</a></li>
+          <li><a href="/#pick">非线叙事长片</a></li>
+          <li><a href="/#pick">独立纪录</a></li>
+          <li><a href="/#pick">先锋动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>交叉形态</h4>
+        <ul>
+          <li><a href="/#pick">散文电影</a></li>
+          <li><a href="/#pick">伪纪录</a></li>
+          <li><a href="/#pick">舞台影像</a></li>
+          <li><a href="/#pick">装置短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">观影路径</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#timeline">解封时间线</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>站内条目信息、评分与热度均为整理示例，用于呈现内容结构；片名与创作小组为示意条目。当前参考时间 2026 年 11 月 25 日。</span>
+      <span>© 2026 91另类国产 · 内容整理与编辑</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('q');
+  var btn = document.getElementById('qbtn');
+  var grid = document.getElementById('cardGrid');
+  var empty = document.getElementById('searchEmpty');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+
+  function run(){
+    var kw = (input.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.classList.remove('hide'); });
+      empty.classList.remove('on');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = (c.getAttribute('data-key') || '') + ' ' + c.textContent;
+      var ok = text.toLowerCase().indexOf(kw) > -1;
+      c.classList.toggle('hide', !ok);
+      if(ok) hit++;
+    });
+    empty.classList.toggle('on', hit === 0);
+  }
+
+  if(btn) btn.addEventListener('click', run);
+  if(input){
+    input.addEventListener('input', run);
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); run(); }
+    });
+  }
+})();
+</script>
+
+</body>
+                                                            </html>
